@@ -17,7 +17,7 @@ We will write code in R and to this end, it is recommended to install [RStudio](
 
 
 
-- Some additional references for the interested student (deeper and longer explanations on most topics):
+- Some additional references for the interested student:
 
   1. *Introduction to Probability*, by Dimitri P. Bertsekas and John N. Tsitsiklis.
 
