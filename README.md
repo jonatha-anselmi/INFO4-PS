@@ -1,10 +1,10 @@
 # INFO4-PS: Probabilit&eacute;s et simulation
 
-This is the website for the "Probabilit&eacute;s et simulation" course held at PolyTech INFO4.
+This is the website for the "Probabilit&eacute;s et simulation" course held at PolyTech INFO4 (2026/2027).
 
 [Jonatha Anselmi](https://polaris.imag.fr/jonatha.anselmi/) is in charge of the lectures and [Karl Gottlieb](mailto:karl.gottlieb@inria.fr) will help with exercise sessions (TD).
 
-See the [official schedule]([https://ade-uga-ro-vs.grenet.fr/direct/index.jsp](https://ade-uga-ro-vs.grenet.fr/direct/index.jsp?data=47f3849528cb6c208f21b447d2818cf4cd22dbe6f6c62fb4cd5c03fbc504fc8a1919d709760e372eb2456a3a7f88caa78e060d90c008129e68e2fbc2cdbc2515ecec889591ead4e8d4d43de162423f09e454e8d83532d1b833861787f589f2dc,1)) with room information.
+See the [official schedule](https://ade-uga-ro-vs.grenet.fr/direct/index.jsp?data=47f3849528cb6c208f21b447d2818cf4cd22dbe6f6c62fb4cd5c03fbc504fc8a1919d709760e372eb2456a3a7f88caa78e060d90c008129e68e2fbc2cdbc2515ecec889591ead4e8d4d43de162423f09e454e8d83532d1b833861787f589f2dc,1) with room information.
 
 **We will follow and cover most of the material
 presented in [Probabilités et statistique pour
