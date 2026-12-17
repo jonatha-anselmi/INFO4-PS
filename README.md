@@ -1,6 +1,6 @@
 # INFO4-PS: Probabilit&eacute;s et simulation
 
-This is the website for the "Probabilit&eacute;s et simulation" course held at PolyTech INFO4.
+This is the website for the "Probabilit&eacute;s et simulation" course held at PolyTech INFO4, academic year 2026--2027.
 
 [Jonatha Anselmi](https://polaris.imag.fr/jonatha.anselmi/) is in charge of the lectures and [Karl Gottlieb](mailto:karl.gottlieb@inria.fr) will help with exercise sessions (TD).
 
@@ -42,4 +42,4 @@ We will write code in R and to this end, it is recommended to install [RStudio](
 | #10 | Rejection Sampling  (Ch.4) |  [Rejection Sampling in R](https://github.com/jonatha-anselmi/INFO4-PS/blob/master/Rmd/TD10_RM.Rmd)     |
 | #11 | Modes of convergence of sequences of random variables  (Ch.5)                             |      |
 | #12 | Law of Large Numbers / Central Limit Theorem  (Ch.5)                              |   LLN and CLT in R     |
-| #13 | [LLM: A Probabilistic Perspective](https://github.com/jonatha-anselmi/INFO4-PS/blob/master/pdf/llm-probability.pdf)                |   Correction of past exams     |
+| #13 | [LLM: A Probabilistic Perspective](https://github.com/jonatha-anselmi/INFO4-PS/blob/master/pdf/llm-probability.pdf)                |   [Correction of past exams](https://github.com/jonatha-anselmi/INFO4-PS/blob/master/pdf/PS-examen-24-12-19_correction.pdf)     |
